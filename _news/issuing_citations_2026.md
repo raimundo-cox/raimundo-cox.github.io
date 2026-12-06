@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I presented my paper "Kant on Moral Conscience" at the series _Issuing Citations_ organized by the Beatrice Institute (Pittsburgh).
+I presented my paper "Kant on Moral Conscience" at the series [_Issuing Citations_](https://beatriceinstitute.org/issuing-citations) organized by the Beatrice Institute (Pittsburgh).
