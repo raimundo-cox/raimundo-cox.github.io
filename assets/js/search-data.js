@@ -94,6 +94,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-presented-my-paper-kant-on-re-defining-metaphysics-at-the-colloquium-from-leibniz-to-kant-ruptures-and-continuities-at-the-university-of-são-paulo",
           title: 'I presented my paper “Kant on Re-Defining Metaphysics” at the Colloquium ‘From Leibniz...',
           description: "",
+          section: "News",},{id: "news-i-gave-a-talk-on-the-reception-of-german-idealism-in-the-twenty-first-century-at-the-breakfast-philosophy-club-a-student-led-initiative-that-brings-together-undergraduate-and-graduate-students-from-the-university-of-pittsburgh-carnegie-mellon-university-and-duquesne-university",
+          title: 'I gave a talk on the reception of German Idealism in the twenty-first...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
