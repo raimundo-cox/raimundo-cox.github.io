@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I gave a talk on Hegel's Philosophy of Art for the Philosophy Club at the University of Pittsburgh.
+I was invited by the Philosophy Club at the University of Pittsburgh, a student-run organization dedicated to fostering philosophical discussion, to speak about Hegel’s philosophy of art and its place within his philosophical system.
